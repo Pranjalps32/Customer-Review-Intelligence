@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,Training Time (seconds)
+Balanced Logistic Regression,0.818,0.66502115810476,0.63
+Linear SVM Baseline,0.8445,0.6685505136564922,0.31
+Tuned Linear SVM,0.8455,0.674244600715189,13.91
